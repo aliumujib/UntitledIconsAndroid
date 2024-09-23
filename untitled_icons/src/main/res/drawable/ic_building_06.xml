@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<vector xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:width="24dp" ns0:height="24dp" ns0:viewportWidth="24" ns0:viewportHeight="24">
+  <path ns0:pathData="M11,11H6.2C5.0799,11 4.5198,11 4.092,11.218C3.7157,11.4097 3.4097,11.7157 3.218,12.092C3,12.5198 3,13.0799 3,14.2V21M21,21V6.2C21,5.0799 21,4.5198 20.782,4.092C20.5903,3.7157 20.2843,3.4097 19.908,3.218C19.4802,3 18.9201,3 17.8,3H14.2C13.0799,3 12.5198,3 12.092,3.218C11.7157,3.4097 11.4097,3.7157 11.218,4.092C11,4.5198 11,5.0799 11,6.2V21M22,21H2M14.5,7H17.5M14.5,11H17.5M14.5,15H17.5" ns0:strokeLineJoin="round" ns0:strokeWidth="2" ns0:fillColor="#00000000" ns0:strokeColor="#FFFFFF" ns0:strokeLineCap="round" />
+</vector>
