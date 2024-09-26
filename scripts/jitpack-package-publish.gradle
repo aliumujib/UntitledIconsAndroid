@@ -1,0 +1,34 @@
+apply plugin: 'maven-publish'
+//https://vtsen.hashnode.dev/how-to-publish-android-library-on-jitpackio-with-github
+
+def JITPACK_LIB_GROUP_ID = 'com.aliumujib.untitledicons'
+def JITPACK_ARTIFACT_ID = 'untitledicons'
+def LIB_VERSION = 'v1.0.0'
+
+task sourceJar(type: Jar) {
+    from android.sourceSets.main.java.srcDirs
+    classifier "sources"
+}
+
+publishing {
+    repositories {
+        maven {
+            name = 'CustomMaven'
+            url = "file://${buildDir}/repo"
+        }
+    }
+
+    publications {
+        release(MavenPublication) {
+            groupId = JITPACK_LIB_GROUP_ID
+            artifactId = JITPACK_ARTIFACT_ID
+            version = LIB_VERSION
+
+            afterEvaluate {
+                from components.release
+            }
+        }
+    }
+}
+
+publish.dependsOn(assemble)

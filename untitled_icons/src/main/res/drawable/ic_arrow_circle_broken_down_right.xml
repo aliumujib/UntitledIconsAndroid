@@ -1,4 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
-<vector xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:width="24dp" ns0:height="24dp" ns0:viewportWidth="24" ns0:viewportHeight="24">
-  <path ns0:pathData="M9.4104,2.3394C12.7466,1.4485 16.4538,2.3117 19.0711,4.929C22.9763,8.8342 22.9763,15.1659 19.0711,19.0711C15.1658,22.9764 8.8342,22.9764 4.9289,19.0711C2.3116,16.4538 1.4485,12.7467 2.3394,9.4105M15.0001,9.0001V15.0001M15.0001,15.0001H9.0001M15.0001,15.0001L4.9999,5" ns0:strokeLineJoin="round" ns0:strokeWidth="2" ns0:fillColor="#00000000" ns0:strokeColor="#FFFFFF" ns0:strokeLineCap="round" />
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+  <path android:pathData="M9.4104,2.3394C12.7466,1.4485 16.4538,2.3117 19.0711,4.929C22.9763,8.8342 22.9763,15.1659 19.0711,19.0711C15.1658,22.9764 8.8342,22.9764 4.9289,19.0711C2.3116,16.4538 1.4485,12.7467 2.3394,9.4105M15.0001,9.0001V15.0001M15.0001,15.0001H9.0001M15.0001,15.0001L4.9999,5" android:strokeLineJoin="round" android:strokeWidth="2" android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeLineCap="round" />
 </vector>

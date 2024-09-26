@@ -1,4 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
-<vector xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:width="24dp" ns0:height="24dp" ns0:viewportWidth="24" ns0:viewportHeight="24">
-  <path ns0:pathData="M7,19.4C7,20.8359 8.1193,22 9.5,22C10.8807,22 12,20.8359 12,19.4V11M12,11C10.3898,11 8,12 8,12C8,12 6.6102,11 5,11C3.3898,11 2,12 2,12C2,6.4771 6.4771,2 12,2C17.5228,2 22,6.4771 22,12C22,12 20.6102,11 19,11C17.3898,11 16,12 16,12C16,12 13.6102,11 12,11Z" ns0:strokeLineJoin="round" ns0:strokeWidth="2" ns0:fillColor="#00000000" ns0:strokeColor="#FFFFFF" ns0:strokeLineCap="round" />
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+  <path android:pathData="M7,19.4C7,20.8359 8.1193,22 9.5,22C10.8807,22 12,20.8359 12,19.4V11M12,11C10.3898,11 8,12 8,12C8,12 6.6102,11 5,11C3.3898,11 2,12 2,12C2,6.4771 6.4771,2 12,2C17.5228,2 22,6.4771 22,12C22,12 20.6102,11 19,11C17.3898,11 16,12 16,12C16,12 13.6102,11 12,11Z" android:strokeLineJoin="round" android:strokeWidth="2" android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeLineCap="round" />
 </vector>

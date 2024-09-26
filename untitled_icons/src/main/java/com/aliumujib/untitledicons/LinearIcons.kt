@@ -1,6 +1,5 @@
 package com.aliumujib.untitledicons
 
-import io.eyram.iconsax.R
 
 object LinearIcons {
 
@@ -1145,7 +1144,6 @@ object LinearIcons {
     val ZapCircle = R.drawable.ic_zap_circle
     val ZapFast = R.drawable.ic_zap_fast
     val ZapOff = R.drawable.ic_zap_off
-    val ZapSquare = R.drawable.ic_zap_square
     val Zap = R.drawable.ic_zap
     val ZoomIn = R.drawable.ic_zoom_in
     val ZoomOut = R.drawable.ic_zoom_out

@@ -1,4 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
-<vector xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:width="24dp" ns0:height="24dp" ns0:viewportWidth="24" ns0:viewportHeight="24">
-  <path ns0:pathData="M20.0017,6.0002C22.6667,9.545 22.6661,14.4578 20,18.0021M12,22C13.5711,22 15.0575,21.6377 16.3803,20.9921C16.2542,20.9974 16.1274,21 16,21C11.0294,21 7,16.9706 7,12C7,7.0294 11.0294,3 16,3C16.1274,3 16.2542,3.0027 16.3803,3.0079C15.0575,2.3623 13.5711,2 12,2C6.4771,2 2,6.4771 2,12C2,17.5228 6.4771,22 12,22Z" ns0:strokeLineJoin="round" ns0:strokeWidth="2" ns0:fillColor="#00000000" ns0:strokeColor="#FFFFFF" ns0:strokeLineCap="round" />
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+  <path android:pathData="M20.0017,6.0002C22.6667,9.545 22.6661,14.4578 20,18.0021M12,22C13.5711,22 15.0575,21.6377 16.3803,20.9921C16.2542,20.9974 16.1274,21 16,21C11.0294,21 7,16.9706 7,12C7,7.0294 11.0294,3 16,3C16.1274,3 16.2542,3.0027 16.3803,3.0079C15.0575,2.3623 13.5711,2 12,2C6.4771,2 2,6.4771 2,12C2,17.5228 6.4771,22 12,22Z" android:strokeLineJoin="round" android:strokeWidth="2" android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeLineCap="round" />
 </vector>
