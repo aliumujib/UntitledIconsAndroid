@@ -14,24 +14,67 @@ An unofficial library of 1,100+ free SVG icons for Android, based on the Untitle
 
 [![](https://jitpack.io/v/aliumujib/UntitledIconsAndroid.svg)](https://jitpack.io/#aliumujib/UntitledIconsAndroid)
 
-### Gradle
+### Gradle (Kotlin DSL)
 
-Add JitPack to your project-level `settings.gradle.kts`:
+**Step 1.** Add the JitPack repository to your `settings.gradle.kts`:
 
 ```kotlin
 dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
+        mavenCentral()
+        google()
         maven { url = uri("https://jitpack.io") }
     }
 }
 ```
 
-Add the dependency to your **module**'s `build.gradle.kts`:
+**Step 2.** Add the dependency to your module's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
     implementation("com.github.aliumujib:UntitledIconsAndroid:v1.0.0")
 }
+```
+
+### Gradle (Groovy DSL)
+
+**Step 1.** Add the JitPack repository to your `settings.gradle`:
+
+```groovy
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        mavenCentral()
+        google()
+        maven { url 'https://jitpack.io' }
+    }
+}
+```
+
+**Step 2.** Add the dependency to your module's `build.gradle`:
+
+```groovy
+dependencies {
+    implementation 'com.github.aliumujib:UntitledIconsAndroid:v1.0.0'
+}
+```
+
+### Maven
+
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+
+<dependency>
+    <groupId>com.github.aliumujib</groupId>
+    <artifactId>UntitledIconsAndroid</artifactId>
+    <version>v1.0.0</version>
+</dependency>
 ```
 
 ## Usage
