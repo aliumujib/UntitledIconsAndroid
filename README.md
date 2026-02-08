@@ -12,15 +12,25 @@ An unofficial library of 1,100+ free SVG icons for Android, based on the Untitle
 
 ## Download
 
-[![Maven Central](https://img.shields.io/maven-central/v/io.github.being-eyram/untitled-icons-android?color=G&style=for-the-badge)](https://search.maven.org/artifact/io.github.being-eyram/untitled-icons-android)
+[![](https://jitpack.io/v/aliumujib/UntitledIconsAndroid.svg)](https://jitpack.io/#aliumujib/UntitledIconsAndroid)
 
 ### Gradle
 
-Add the dependency below to your **module**'s `build.gradle` file:
+Add JitPack to your project-level `settings.gradle.kts`:
 
-```gradle
+```kotlin
+dependencyResolutionManagement {
+    repositories {
+        maven { url = uri("https://jitpack.io") }
+    }
+}
+```
+
+Add the dependency to your **module**'s `build.gradle.kts`:
+
+```kotlin
 dependencies {
-    implementation "io.github.being-eyram:untitled-icons-android:1.0.0"
+    implementation("com.github.aliumujib:UntitledIconsAndroid:v1.0.0")
 }
 ```
 
